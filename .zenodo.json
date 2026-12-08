@@ -1,0 +1,29 @@
+{
+  "title": "Entry rules and travel authorization fees for U.S., UK, Canadian, Australian and EU passports",
+  "upload_type": "dataset",
+  "description": "What 22+ destinations require before travel (visa, electronic travel authorization or nothing), maximum stays, passport validity rules and official fees, each row checked against the destination government's own pages and dated. Copy of the CSVs published at https://tripplanclear.com/data/, which is the primary, daily-monitored version.",
+  "creators": [
+    {
+      "name": "Trip Plan Clear",
+      "affiliation": "Blue Tree Technology LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "travel",
+    "visa",
+    "electronic travel authorization",
+    "ETA",
+    "ETIAS",
+    "passport validity",
+    "entry requirements"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://tripplanclear.com/data/",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
