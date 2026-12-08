@@ -1,0 +1,111 @@
+destination_code,destination,passport,requirement,authorization_id,max_stay,max_stay_days,passport_rule,passport_months,airside_transit,last_checked
+AE,United Arab Emirates,US,visa-on-arrival,,90 days in 180 days,90,months-after-arrival,6,none,2026-10-29
+AE,United Arab Emirates,GB,visa-on-arrival,,90 days in 180 days,90,months-after-arrival,6,none,2026-10-29
+AE,United Arab Emirates,CA,visa-on-arrival,,90 days in 180 days,90,months-after-arrival,6,none,2026-10-29
+AE,United Arab Emirates,AU,visa-on-arrival,,,,months-after-arrival,6,none,2026-10-29
+AE,United Arab Emirates,EU,visa-on-arrival,,,,months-after-arrival,6,none,2026-10-29
+AU,Australia,US,eta,au-eta-601,3 months per visit,90,valid-for-stay,,none,2026-10-29
+AU,Australia,GB,evisa,au-evisitor-651,3 months per visit,90,valid-for-stay,,none,2026-10-29
+AU,Australia,CA,eta,au-eta-601,3 months per visit,90,valid-for-stay,,none,2026-10-29
+AU,Australia,AU,citizen,,Unlimited,,valid-for-stay,,none,2026-10-29
+AU,Australia,EU,evisa,au-evisitor-651,3 months per visit,90,valid-for-stay,,none,2026-10-29
+BR,Brazil,US,evisa,br-evisa,Up to 90 days per year,90,months-after-arrival,6,,2026-10-30
+BR,Brazil,GB,visa-free,,90 days,90,months-after-arrival,6,none,2026-10-30
+BR,Brazil,CA,evisa,br-evisa,90 days,90,valid-for-stay,6,,2026-10-30
+BR,Brazil,AU,evisa,br-evisa,Up to 90 days per year,90,months-after-arrival,6,,2026-10-30
+BR,Brazil,EU,visa-free,,90 days in any 180-day period,90,months-after-arrival,6,none,2026-10-30
+CA,Canada,US,visa-free,,Usually up to 6 months,,valid-for-stay,,none,2026-12-02
+CA,Canada,GB,eta,ca-eta,Usually up to 6 months,,valid-for-stay,,auth,2026-12-02
+CA,Canada,CA,citizen,,,,valid-for-stay,,none,2026-12-02
+CA,Canada,AU,eta,ca-eta,Usually up to 6 months,,valid-for-stay,,auth,2026-12-02
+CA,Canada,EU,eta,ca-eta,Usually up to 6 months,,valid-for-stay,,auth,2026-12-02
+CN,China (mainland),US,visa,,,,months-after-arrival,6,none,2026-12-03
+CN,China (mainland),GB,visa-free,,30 days,30,months-after-arrival,6,none,2026-12-03
+CN,China (mainland),CA,visa-free,,30 days,30,months-after-arrival,6,none,2026-12-03
+CN,China (mainland),AU,visa-free,,30 days,30,months-after-arrival,6,none,2026-12-03
+CN,China (mainland),EU,visa-free,,30 days,30,months-after-arrival,6,none,2026-12-03
+CR,Costa Rica,US,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-10-29
+CR,Costa Rica,GB,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-10-29
+CR,Costa Rica,CA,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-10-29
+CR,Costa Rica,AU,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-10-29
+CR,Costa Rica,EU,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-10-29
+CY,Cyprus,US,visa-free,,90 days in any 180-day period (separate from Schengen),90,months-after-departure,3,none,2026-10-29
+CY,Cyprus,GB,visa-free,,90 days in any 180-day period (separate from Schengen),90,months-after-departure,3,none,2026-10-29
+CY,Cyprus,CA,visa-free,,90 days in any 180-day period (separate from Schengen),90,months-after-departure,6,none,2026-10-29
+CY,Cyprus,AU,visa-free,,90 days in any 180-day period (separate from Schengen),90,months-after-departure,3,none,2026-10-29
+CY,Cyprus,EU,free-movement,,no short-stay limit (free movement),,valid-for-stay,3,none,2026-10-29
+DO,Dominican Republic,US,visa-free,,30 days (can be extended for a fee),30,valid-for-stay,6,none,2026-12-06
+DO,Dominican Republic,GB,visa-free,,30 days (can be extended for a fee),30,valid-for-stay,6,none,2026-12-06
+DO,Dominican Republic,CA,visa-free,,30 days (can be extended for a fee),30,valid-for-stay,6,none,2026-12-06
+DO,Dominican Republic,AU,visa-free,,30 days (can be extended for a fee),30,months-after-arrival,6,none,2026-12-06
+DO,Dominican Republic,EU,visa-free,,30 days (can be extended for a fee),30,valid-for-stay,6,none,2026-12-06
+GB,United Kingdom,US,eta,uk-eta,6 months,180,valid-for-stay,,none,2026-10-29
+GB,United Kingdom,GB,citizen,,unlimited (citizen),,at-entry,,none,2026-10-29
+GB,United Kingdom,CA,eta,uk-eta,6 months,180,valid-for-stay,,none,2026-10-29
+GB,United Kingdom,AU,eta,uk-eta,6 months,180,valid-for-stay,,none,2026-10-29
+GB,United Kingdom,EU,eta,uk-eta,6 months,180,valid-for-stay,,none,2026-10-29
+IE,Ireland,US,visa-free,,Up to 3 months (the officer decides),90,valid-for-stay,,none,2026-10-29
+IE,Ireland,GB,free-movement,,,,at-entry,,none,2026-10-29
+IE,Ireland,CA,visa-free,,Up to 3 months (the officer decides),90,valid-for-stay,,none,2026-10-29
+IE,Ireland,AU,visa-free,,Up to 3 months (the officer decides),90,valid-for-stay,,none,2026-10-29
+IE,Ireland,EU,free-movement,,,,at-entry,,none,2026-10-29
+IL,Israel,US,eta,eta-il,Up to 90 days per visit,90,months-after-arrival,3,none,2026-12-02
+IL,Israel,GB,eta,eta-il,Up to 3 months (90 days),90,months-after-arrival,3,none,2026-12-02
+IL,Israel,CA,eta,eta-il,Up to 90 days,90,months-after-arrival,3,none,2026-12-02
+IL,Israel,AU,eta,eta-il,Up to 90 days per visit,90,months-after-arrival,3,none,2026-12-02
+IL,Israel,EU,eta,eta-il,Up to 90 days per visit,90,months-after-arrival,3,none,2026-12-02
+IN,India,US,evisa,in-e-tourist-visa,"Set by the e-Visa (30 days, or up to 180 days a year on a 1- or 5-year e-Visa)",,months-after-arrival,6,none,2026-10-29
+IN,India,GB,evisa,in-e-tourist-visa,Set by the e-Visa,,months-after-arrival,6,none,2026-10-29
+IN,India,CA,evisa,in-e-tourist-visa,Set by the e-Visa,,months-after-arrival,6,none,2026-10-29
+IN,India,AU,evisa,in-e-tourist-visa,Set by the e-Visa,,months-after-arrival,6,none,2026-10-29
+IN,India,EU,evisa,in-e-tourist-visa,Set by the e-Visa,,months-after-arrival,6,none,2026-10-29
+JP,Japan,US,visa-free,,90 days,90,valid-for-stay,,,2026-10-29
+JP,Japan,GB,visa-free,,90 days (can be extended to 6 months in Japan),90,valid-for-stay,,,2026-10-29
+JP,Japan,CA,visa-free,,90 days,90,valid-for-stay,,,2026-10-29
+JP,Japan,AU,visa-free,,90 days,90,valid-for-stay,,,2026-10-29
+JP,Japan,EU,visa-free,,90 days,90,valid-for-stay,,,2026-10-29
+KR,South Korea,US,visa-free,kr-keta,90 days,90,valid-for-stay,,none,2026-12-02
+KR,South Korea,GB,visa-free,kr-keta,90 days,90,valid-for-stay,,none,2026-12-02
+KR,South Korea,CA,visa-free,kr-keta,6 months,180,valid-for-stay,,none,2026-12-02
+KR,South Korea,AU,visa-free,kr-keta,90 days,90,valid-for-stay,,none,2026-12-02
+KR,South Korea,EU,eta,kr-keta,Usually 90 days (varies by country),90,valid-for-stay,,none,2026-12-02
+MX,Mexico,US,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-12-02
+MX,Mexico,GB,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-12-02
+MX,Mexico,CA,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-12-02
+MX,Mexico,AU,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-12-02
+MX,Mexico,EU,visa-free,,Up to 180 days (the officer decides),180,valid-for-stay,,none,2026-12-02
+NZ,New Zealand,US,eta,nz-nzeta,3 months,90,months-after-departure,3,auth,2026-10-29
+NZ,New Zealand,GB,eta,nz-nzeta,6 months,180,months-after-departure,3,auth,2026-10-29
+NZ,New Zealand,CA,eta,nz-nzeta,3 months,90,months-after-departure,3,auth,2026-10-29
+NZ,New Zealand,AU,visa-free,,Indefinite,,months-after-departure,3,none,2026-10-29
+NZ,New Zealand,EU,eta,nz-nzeta,3 months,90,months-after-departure,3,auth,2026-10-29
+SG,Singapore,US,visa-free,,Set on arrival (shown in your e-Pass),,months-after-arrival,6,none,2026-10-29
+SG,Singapore,GB,visa-free,,Usually 30 to 90 days (the officer decides),,months-after-arrival,6,none,2026-10-29
+SG,Singapore,CA,visa-free,,Up to 30 days,30,months-after-arrival,6,none,2026-10-29
+SG,Singapore,AU,visa-free,,Set on arrival (shown in your e-Pass),,months-after-arrival,6,none,2026-10-29
+SG,Singapore,EU,visa-free,,Set on arrival (shown in your e-Pass),,months-after-arrival,6,none,2026-10-29
+TH,Thailand,US,visa-free,,30 days (tourism),30,months-after-arrival,6,none,2026-12-02
+TH,Thailand,GB,visa-free,,30 days (tourism),30,months-after-arrival,6,none,2026-12-02
+TH,Thailand,CA,visa-free,,30 days (tourism),30,months-after-arrival,6,none,2026-12-02
+TH,Thailand,AU,visa-free,,30 days (tourism),30,months-after-arrival,6,none,2026-12-02
+TH,Thailand,EU,visa-free,,30 days (tourism),30,months-after-arrival,6,none,2026-12-02
+TR,Türkiye,US,visa-free,,90 days in any 180-day period,90,days-after-arrival,,,2026-10-29
+TR,Türkiye,GB,visa-free,,90 days in any 180-day period,90,days-after-arrival,,,2026-10-29
+TR,Türkiye,CA,visa-free,,90 days in any 180-day period,90,days-after-arrival,,,2026-10-29
+TR,Türkiye,AU,visa-free,,90 days in any 180-day period,90,days-after-arrival,,none,2026-10-29
+TR,Türkiye,EU,visa-free,,90 days,90,at-entry,,,2026-10-29
+US,United States,US,citizen,,,,valid-for-stay,,none,2026-10-29
+US,United States,GB,eta,us-esta,90 days,90,valid-for-stay,,entry,2026-10-29
+US,United States,CA,visa-free,,Usually up to 6 months (the border officer decides),,valid-for-stay,,none,2026-10-29
+US,United States,AU,eta,us-esta,90 days,90,valid-for-stay,,entry,2026-10-29
+US,United States,EU,eta,us-esta,90 days,90,valid-for-stay,,entry,2026-10-29
+VN,Vietnam,US,evisa,vn-evisa,Up to 90 days (e-visa),90,months-after-arrival,6,entry,2026-10-29
+VN,Vietnam,GB,visa-free,,45 days,45,months-after-arrival,6,none,2026-10-29
+VN,Vietnam,CA,evisa,vn-evisa,Up to 90 days (e-visa),90,months-after-departure,6,entry,2026-10-29
+VN,Vietnam,AU,evisa,vn-evisa,Up to 90 days (e-visa),90,months-after-arrival,6,entry,2026-10-29
+VN,Vietnam,EU,visa-free,,45 days,45,months-after-arrival,6,none,2026-10-29
+SCHENGEN,Schengen area (29 countries),US,visa-free,,90 days in any 180-day period,90,months-after-departure,3,none,2026-10-29
+SCHENGEN,Schengen area (29 countries),GB,visa-free,,90 days in any 180-day period,90,months-after-departure,3,none,2026-10-29
+SCHENGEN,Schengen area (29 countries),CA,visa-free,,90 days in any 180-day period,90,months-after-departure,3,none,2026-10-29
+SCHENGEN,Schengen area (29 countries),AU,visa-free,,90 days in any 180-day period,90,months-after-departure,3,none,2026-10-29
+SCHENGEN,Schengen area (29 countries),EU,free-movement,,no short-stay limit (free movement),,valid-for-stay,3,none,2026-10-29
