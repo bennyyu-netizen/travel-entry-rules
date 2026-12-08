@@ -11,6 +11,8 @@ What 22+ destinations require before you travel (visa, electronic travel authori
 
 Trip Plan Clear, "Entry rules and travel authorization fees," https://tripplanclear.com/data/ (accessed <date>). Licensed CC BY 4.0.
 
+Archived snapshots on Zenodo: [doi:10.5281/zenodo.24972322](https://doi.org/10.5281/zenodo.24972322) (all versions). Cite the DOI for a fixed copy; use the web page for the current data.
+
 ## License and limits
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit Trip Plan Clear and link to the home page above.
